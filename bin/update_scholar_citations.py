@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 
+import logging
 import os
 import sys
 import yaml
@@ -63,8 +64,9 @@ def get_scholar_citations() -> None:
 
     citation_data = {"metadata": {"last_updated": today}, "papers": {}}
 
-    scholarly.set_timeout(15)
-    scholarly.set_retries(3)
+    # scholarly can increase this per-request timeout on retries.
+    scholarly.set_timeout(8)
+    scholarly.set_retries(2)
     try:
         author = scholarly.search_author_id(SCHOLAR_USER_ID)
         # Citation counts are included in the publication list. Avoid fetching
@@ -128,6 +130,8 @@ def get_scholar_citations() -> None:
 
 
 if __name__ == "__main__":
+    logging.basicConfig(format="%(levelname)s %(name)s: %(message)s")
+    logging.getLogger("scholarly").setLevel(logging.INFO)
     try:
         get_scholar_citations()
     except Exception as e:

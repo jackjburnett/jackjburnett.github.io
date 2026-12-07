@@ -61,6 +61,10 @@ jobs:
           if [ $status -eq 0 ]; then
             echo "✅ Citation update succeeded (started at $start_time, ended at $end_time)."
             echo "✅ Citation update succeeded." >> $GITHUB_STEP_SUMMARY
+          elif [ $status -eq 124 ]; then
+            echo "::error::Google Scholar citation update timed out after 90 seconds. See the scholarly logs above for the last request or retry."
+            echo "Google Scholar citation update timed out after 90 seconds. No changes were published." >> "$GITHUB_STEP_SUMMARY"
+            exit "$status"
           else
             echo "❌ Citation update script failed with exit code $status (started at $start_time, ended at $end_time)."
             echo "❌ Citation update script failed with exit code $status." >> $GITHUB_STEP_SUMMARY
