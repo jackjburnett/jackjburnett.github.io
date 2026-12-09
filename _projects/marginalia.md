@@ -8,4 +8,7 @@ category:
 related_publications: false
 ---
 
-Playable prototypes will be released when ready.
+### [IMG_0001](https://walzr.com/IMG_0001)
+
+This is what the internet was made for, getting glimpses into strangers lives.
+Baby videos, celebrations, and people in love sharing real videos of their life to friends and family.
