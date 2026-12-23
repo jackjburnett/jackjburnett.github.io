@@ -3,7 +3,7 @@ layout: page
 title: WoW Stats
 description: A dashboard of my World of Warcraft characters
 img: assets/img/projects/warcraft.png
-importance: 6
+importance: 7
 category: other
 redirect: https://jackjburnett.github.io/warcraft/
 ---

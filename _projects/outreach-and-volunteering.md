@@ -2,7 +2,7 @@
 layout: page
 title: Outreach and Volunteering
 description: Notable outputs from widening participation, inclusive education, and school governance
-importance: 2
+importance: 3
 category: other
 img: assets/img/projects/outreach.png
 toc:
