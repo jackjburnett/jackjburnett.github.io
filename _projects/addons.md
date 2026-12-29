@@ -7,6 +7,8 @@ importance: 7
 category: other
 ---
 
+_All Addons can be found on my [CurseForge profile](https://www.curseforge.com/members/karvelwow/projects)_
+
 ## [Auto Talent Swapper](https://www.curseforge.com/wow/addons/autotalentswapper)
 
 Automates (or notifies) talent swaps for entering instanced content (Arenas, BGs, and Dungeons).
